@@ -2,6 +2,9 @@
 
 **Description du châssis**
 
+
+**Liens vers les sous-composants**
+
 [Description de la suspension] (Suspension)
 
 [Description de la direction] (Direction)
