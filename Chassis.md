@@ -1,4 +1,4 @@
-## Pages1 décrivant le châssis et ses sous-composants
+## Pages décrivant le châssis et ses sous-composants
 
 **Description du châssis**
 
