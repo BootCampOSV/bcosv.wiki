@@ -1,3 +1,3 @@
 # Test, ok ca marche!
 
-[Suspension](Suspension)
+[Description de la suspension](Suspension)
