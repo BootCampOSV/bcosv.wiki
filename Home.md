@@ -4,6 +4,10 @@ Bienvenue, Welcome sur le Wiki de la nomenclature d'un véhicule
 
 ![Affranchie](https://github.com/BootCampOSV/bcosv/blob/master/Doc/figures/Affranchie_Affranchie_OSVehicle_by_Loi%CC%88cLeGuen-REDDOT-project.jpg)
 
+The car to build.
+
+![Unmounted vehicle](https://github.com/BootCampOSV/bcosv/blob/master/Doc/figures/OSV_V%C3%A9hicle%20d%C3%A9mont%C3%A9.jpg)
+
 # MATERIALS :
 
 To download the 3D original files (2 and 4 seats versions) available as a ".step": [Open Source Vehicle](https://www.osvehicle.com/osv-platform/)
