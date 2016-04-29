@@ -2,7 +2,7 @@
 
 Bienvenue, Welcome sur le Wiki de la nomenclature d'un véhicule
 
-![](https://github.com/BootCampOSV/bcosv/blob/master/Doc/figures/Affranchie_Affranchie_OSVehicle_by_Loi%CC%88cLeGuen-REDDOT-project.jpg)
+![Affranchie](https://github.com/BootCampOSV/bcosv/blob/master/Doc/figures/Affranchie_Affranchie_OSVehicle_by_Loi%CC%88cLeGuen-REDDOT-project.jpg)
 
 # MATERIALS :
 
