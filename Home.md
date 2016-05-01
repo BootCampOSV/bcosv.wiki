@@ -19,7 +19,7 @@ To view and explore the 3D files (impossible to modify as a read only use) :
 * 2. [freeCAD](http://www.freecadweb.org) 
 * 3. [pythonOCC](http://www.pythonocc.org)
 
-# Website associate to the gh-pages branch
+# Website associated with the gh-pages branch
 
 The gh-pages branch of this repository is going to provide a 3D description of the vehicle.
 It intends to become an information center for all parts of the whole vehicle.  
