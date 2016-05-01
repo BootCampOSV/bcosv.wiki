@@ -19,7 +19,11 @@ To view and explore the 3D files (impossible to modify as a read only use) :
 * 2. [freeCAD](http://www.freecadweb.org) 
 * 3. [pythonOCC](http://www.pythonocc.org)
 
+# Website associate to the gh-pages branch
 
-# Site Web associé à ce dépôt
+The gh-pages branch of this repository is going to provide a 3D description of the vehicle.
+It intends to become an information center for all parts of the whole vehicle.  
 
 [OSV Vehicle Parts in 3D (in Progress)](http://bootcamposv.github.io/bcosv)
+
+This website requires the activation of WebGL in your browser. For chrome the procedure is described [here](http://superuser.com/questions/836832/how-can-i-enable-webgl-in-my-browser)
